@@ -22,3 +22,5 @@ Each Fruit has the following components:
 * Pic: the picture of the Fruit
 
 we choose to represent the Fruits with power stones: 
+![greenStone](https://user-images.githubusercontent.com/57855070/72688228-cd1c0280-3b0d-11ea-9ed7-caa4c91b55cd.png)
+![redStone](https://user-images.githubusercontent.com/57855070/72688248-f046b200-3b0d-11ea-8079-fcbddb8425e6.png)
