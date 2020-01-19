@@ -10,8 +10,9 @@ Each robot has the following components:
 * path: The robot's way to the fruits
 * robotFruit: The fruits of the robot
 
-The main function of the department is insert data from JSON file that came from the server into object Robot 
-in
+we choose to represent the robots with super heroes: 
+![blackWidoew](https://user-images.githubusercontent.com/57855070/72688152-33545580-3b0d-11ea-98dc-464896538e68.png)
+![spidermen](https://user-images.githubusercontent.com/57855070/72688190-731b3d00-3b0d-11ea-8399-a04b429ba0dc.png)![captainAmerica](https://user-images.githubusercontent.com/57855070/72688209-980fb000-3b0d-11ea-9cf0-ac47117dbce7.png)
 
 ## Fruit:
 Each Fruit has the following components:
@@ -20,4 +21,4 @@ Each Fruit has the following components:
 * Point3D pos: The location of the Fruit in the graph
 * Pic: the picture of the Fruit
 
-The main function of the department is insert data from JSON file that came from the server into object Fruit 
+we choose to represent the Fruits with power stones: 
