@@ -1,3 +1,5 @@
+the Robot and the Fruit is implement the interface elementsInTheGame, this interface inherits the node_data interface (which is in the project we were based on).
+
 ## Robot:
 Each robot has the following components:
 * id: Robot Number
@@ -18,6 +20,8 @@ we choose to represent the robots with super heroes:
 
 ![captainAmerica](https://user-images.githubusercontent.com/57855070/72688209-980fb000-3b0d-11ea-9cf0-ac47117dbce7.png)
 
+for all the robot in the game we have an object named Robot contain.
+
 ## Fruit:
 Each Fruit has the following components:
 * value: The value of the Fruit
@@ -28,3 +32,5 @@ Each Fruit has the following components:
 we choose to represent the Fruits with power stones: 
 ![greenStone](https://user-images.githubusercontent.com/57855070/72688228-cd1c0280-3b0d-11ea-9ed7-caa4c91b55cd.png)
 ![redStone](https://user-images.githubusercontent.com/57855070/72688248-f046b200-3b0d-11ea-8079-fcbddb8425e6.png)
+
+for all the fruit we have an object named Fruit contain.
