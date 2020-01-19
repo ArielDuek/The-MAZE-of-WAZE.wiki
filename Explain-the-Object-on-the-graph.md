@@ -12,11 +12,11 @@ Each robot has the following components:
 
 we choose to represent the robots with super heroes: 
 
-####### ![blackWidoew](https://user-images.githubusercontent.com/57855070/72688152-33545580-3b0d-11ea-98dc-464896538e68.png)
+![blackWidoew](https://user-images.githubusercontent.com/57855070/72688152-33545580-3b0d-11ea-98dc-464896538e68.png)
 
-####### ![spidermen](https://user-images.githubusercontent.com/57855070/72688190-731b3d00-3b0d-11ea-8399-a04b429ba0dc.png)
+![spidermen](https://user-images.githubusercontent.com/57855070/72688190-731b3d00-3b0d-11ea-8399-a04b429ba0dc.png)
 
-####### ![captainAmerica](https://user-images.githubusercontent.com/57855070/72688209-980fb000-3b0d-11ea-9cf0-ac47117dbce7.png)
+![captainAmerica](https://user-images.githubusercontent.com/57855070/72688209-980fb000-3b0d-11ea-9cf0-ac47117dbce7.png)
 
 ## Fruit:
 Each Fruit has the following components:
