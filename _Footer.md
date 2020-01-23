@@ -1,1 +1,1 @@
-Tom Latin and Ariel Duke
+and Ariel Duke
