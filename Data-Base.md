@@ -17,4 +17,7 @@ And finally the user will see all the data as follows:
 
 ![image](https://user-images.githubusercontent.com/57855070/73000690-ecff3f00-3e09-11ea-8587-2f12f259ddca.png)
 
-It is also possible to send the KML of the same document to a database, if the user clicks yes in the KML window will save in another database no
+It is also possible to send the KML of the same game to a database, if the user clicks yes in the KML window will save else no.
+
+![image](https://user-images.githubusercontent.com/57855070/73015539-e7632280-3e24-11ea-9292-d0c31b6c1ef6.png)
+
